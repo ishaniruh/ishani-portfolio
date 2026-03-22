@@ -1,6 +1,6 @@
-import React, { useRef } from 'react';
+import { useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
-import { Stars, Float, Sphere, MeshDistortMaterial } from '@react-three/drei';
+import { Stars, Float, MeshDistortMaterial } from '@react-three/drei';
 import * as THREE from 'three';
 
 const FloatingShapes = () => {
